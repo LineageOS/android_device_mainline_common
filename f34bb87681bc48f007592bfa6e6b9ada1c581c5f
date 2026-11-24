@@ -70,6 +70,24 @@
       "parentUuid": "3283fa71_ca440bc1",
       "revId": "f34bb87681bc48f007592bfa6e6b9ada1c581c5f",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "572d8d98_9acf5d3a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 14048
+      },
+      "writtenOn": "2026-11-24T04:49:05Z",
+      "side": 1,
+      "message": "No issues have been seen on my devices either. I will merge this soon unless a current fail case is provided.",
+      "parentUuid": "a3757e99_00e0f175",
+      "revId": "f34bb87681bc48f007592bfa6e6b9ada1c581c5f",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
