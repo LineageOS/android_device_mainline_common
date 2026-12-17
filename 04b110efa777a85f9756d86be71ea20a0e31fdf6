@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6eb73559_ecc91b60",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 27741
+      },
+      "writtenOn": "2026-12-17T01:45:55Z",
+      "side": 1,
+      "message": "so i have a couple issues here:\n1. i think t210 will not be happy abt 8k\n2. how do we maintain this for encoders? some cpus can handle av1, some hw can handle av1, but many systems fully cannot encode av1 usably. imo we should override per dev or per soc",
+      "revId": "04b110efa777a85f9756d86be71ea20a0e31fdf6",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
